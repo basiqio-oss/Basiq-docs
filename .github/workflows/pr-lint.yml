@@ -67,7 +67,7 @@ jobs:
       # Send Slack notification if warnings exist
       - name: Send Slack Notification if Warnings Exist
         if: env.warnings == '1'
-        uses: slackapi/slack-github-action@dcb1066f776dd043e64d0e8ba94ca15cc7e1875d
+        uses: slackapi/slack-github-action@0bc3581177d9a0f8d555e07689384b376528e8fa
         with:
           payload: |
             {
