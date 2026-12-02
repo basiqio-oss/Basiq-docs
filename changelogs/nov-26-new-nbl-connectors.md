@@ -1,7 +1,7 @@
 ---
 title: Nov '26 - New NBL Connectors
 author: Ashman Malik
-hidden: true
+hidden: false
 published_at: '2026-11-24T00:27:02.766Z'
 type: added
 ---
@@ -20,6 +20,7 @@ Partners can now select and test the following institutions through Basiq:
 - Mazda Finance (AU21100)
 - Power Alliance Finance (AU21110)
 - Suzuki Financial Services (AU21120)
+- 360 MMS (AU21130)
 
 ## Getting started
 
