@@ -19,8 +19,8 @@ jobs:
         with:
           node-version: '24'
 
-      - name: Install rdme CLI v10
-        run: npm install -g rdme@10
+      - name: Install rdme CLI v11
+        run: npm install -g rdme@11
 
       - name: Validate API definitions
         run: |
