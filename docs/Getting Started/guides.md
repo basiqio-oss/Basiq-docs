@@ -43,7 +43,7 @@ Explore insights (results derived from financial data for analysis or verificati
     header="Create Insight"
     href="https://api.basiq.io/reference/createinsight"
     icon="fa-solid fa-plus-circle"
-    text="Create account, balance, identity, income, or expense-ratio verification insights. Only expense-ratio verification supports multiple users per request."
+    text="Create account, account identity, balance, identity, income, or expense-ratio verification insights. Only expense-ratio verification supports multiple users per request."
   />
 
   <CoolTile
