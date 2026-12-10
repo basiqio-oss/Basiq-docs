@@ -64,6 +64,7 @@ the full history; keep it in sync with the changelog index in Git.
 - [Nov '23 - MFA Support - Bendigo Bank Integration (Web)](https://api.basiq.io/changelog/nov-23-mfa-support-bendigo-bank-integration-web.md)
 - [Nov'24 - New Features and API updates](https://api.basiq.io/changelog/nov24-new-features.md)
 - [Nov'26 - Account Identity Verification](https://api.basiq.io/changelog/account-identity-verification.md)
+- [Nov '26 - New NBL Connectors](https://api.basiq.io/changelog/nov-26-new-nbl-connectors)
 - [November '22](https://api.basiq.io/changelog/november-22.md)
 - [Oct '25 - Connector Updates, Dashboard UI, and Government Payment Tags](https://api.basiq.io/changelog/oct-25-connector-updates-dashboard-ui-and-government-payment-tags.md)
 - [Oct'23 - Improvements](https://api.basiq.io/changelog/oct23-improvements.md)

@@ -2276,6 +2276,7 @@
         ]
       },
       "ExistingPostInsightsRequest": {
+        "title": "Account, balance, identity, income or expense ratio",
         "type": "object",
         "required": [
           "users",
@@ -3591,6 +3592,7 @@
         }
       },
       "AccountIdentityInsightRequest": {
+        "title": "Account Identity Verification",
         "type": "object",
         "required": [
           "users",
