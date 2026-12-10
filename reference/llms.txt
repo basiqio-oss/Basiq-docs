@@ -50,6 +50,7 @@
   - [List Insight Types](https://api.basiq.io/reference/getinsighttypes.md)
   - [Retrieve Insight Type](https://api.basiq.io/reference/getinsighttype.md)
   - [Account Insights](https://api.basiq.io/reference/getaccountinsights.md)
+  - [Account Identity Verification](https://api.basiq.io/reference/accountidentityverification.md)
   - [Account Balance Insights](https://api.basiq.io/reference/getbalanceinsights.md)
   - [Identity Insights](https://api.basiq.io/reference/getidentityinsights.md)
   - [Income Insights](https://api.basiq.io/reference/verifyincomeinsight.md)
