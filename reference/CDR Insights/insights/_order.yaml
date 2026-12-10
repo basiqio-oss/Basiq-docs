@@ -4,6 +4,7 @@
 - getinsighttypes
 - getinsighttype
 - getaccountinsights
+- accountidentityverification
 - getbalanceinsights
 - getidentityinsights
 - verifyincomeinsight
